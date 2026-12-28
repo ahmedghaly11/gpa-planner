@@ -76,7 +76,7 @@ void main() {
       expect(result.cumulativeGpaHours, 30);
     });
 
-    test('Failed retake is capped at B+ without repeating hours', () {
+    test('Failed retake updates points without repeating hours', () {
       final result = GpaEngine.calculate(
         oldCumulativeGpa: 3.0,
         oldGpaHours: 30,
